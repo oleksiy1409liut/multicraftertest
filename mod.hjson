@@ -8,4 +8,4 @@ minGameVersion: 146
 version: "idk"
 displayName: "multicrafter test"
 subtitle: "idk what to say here"
-dependencies: ["multicrafter"]
+dependencies: ["multicrafter, pollution"]
